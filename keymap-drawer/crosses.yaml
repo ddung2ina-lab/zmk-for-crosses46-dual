@@ -1,147 +1,152 @@
 layout: {zmk_keyboard: crosses, layout_name: gggw_crosses_54_layout}
 layers:
   Base:
-  - ['~', '1', '2', '3', '4', '5', '6', '7', '8', '9']
-  - ['0', '`', '$$mdi:keyboard-tab$$', Q, W, E, R, T, Y, U]
-  - [I, O, P, '$$mdi:backspace$$', '$$mdi:apple-keyboard-control$$', A, S, D, F, G]
-  - [H, J, K, L, ;, '''', '$$mdi:apple-keyboard-shift$$', Z, X, C]
-  - - V
-    - B
-    - N
-    - M
-    - ','
-    - .
-    - /
-    - $$mdi:keyboard-esc$$
-    - {t: LGUI, h: Mouse}
-    - Lower
-  - ['$$mdi:keyboard-space$$', '$$mdi:keyboard-return$$', Raise, '$$mdi:apple-keyboard-option$$']
-  Lower:
-  - ['~', '1', '2', '3', '4', '5', '6', '7', '8', '9']
-  - ['0', '`', '$$mdi:keyboard-tab$$', '1', '2', '3', '4', '5', '6', '7']
-  - - '8'
-    - '9'
-    - '0'
-    - $$mdi:backspace$$
-    - $$mdi:bluetooth-off$$
-    - {h: '1', s: '$$mdi:bluetooth-connect$$'}
-    - {h: '2', s: '$$mdi:bluetooth-connect$$'}
-    - {h: '3', s: '$$mdi:bluetooth-connect$$'}
-    - {h: '4', s: '$$mdi:bluetooth-connect$$'}
-    - {h: '5', s: '$$mdi:bluetooth-connect$$'}
-  - - $$mdi:arrow-left-bold$$
-    - $$mdi:arrow-down-bold$$
-    - $$mdi:arrow-up-bold$$
-    - $$mdi:arrow-right-bold$$
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - $$mdi:apple-keyboard-shift$$
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: LGUI, h: Mouse}
-    - {type: held}
-  - - $$mdi:keyboard-space$$
-    - $$mdi:keyboard-return$$
-    - {t: '$$mdi:transfer$$', type: trans}
-    - $$mdi:apple-keyboard-option$$
-  Raise:
-  - ['~', '1', '2', '3', '4', '5', '6', '7', '8', '9']
-  - ['0', '`', '$$mdi:keyboard-tab$$', '!', '@', '#', $, '%', ^, '&']
-  - - KP MULTIPLY
-    - (
-    - )
-    - $$mdi:backspace$$
-    - $$mdi:apple-keyboard-control$$
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - '-'
-    - '='
-    - '['
-    - ']'
-    - \
-    - '`'
-    - $$mdi:apple-keyboard-shift$$
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - _
-    - +
-    - '{'
-    - '}'
-    - '|'
-    - '~'
-    - {t: LGUI, h: Mouse}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - $$mdi:keyboard-space$$
-    - $$mdi:keyboard-return$$
-    - {type: held}
-    - $$mdi:apple-keyboard-option$$
-  Mouse:
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:mouse-right-click$$', h: right}
-    - {t: '$$mdi:mouse$$', h: middle}
-    - {t: '$$mdi:mouse-left-click$$', h: left}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {type: held}
-    - {type: held alternate}
-  - - {t: '$$mdi:transfer$$', type: trans}
-    - {t: '$$mdi:transfer$$', type: trans}
-    - {type: held alternate}
-    - {t: '$$mdi:transfer$$', type: trans}
+  - '`'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - DEL
+  - $$mdi:keyboard-esc$$
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - $$mdi:backspace$$
+  - $$mdi:apple-keyboard-control$$
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - $$mdi:keyboard-return$$
+  - $$mdi:apple-keyboard-shift$$
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - B
+  - N
+  - M
+  - ','
+  - /
+  - $$mdi:apple-keyboard-shift$$
+  - {t: '$$mdi:mouse-left-click$$', h: left}
+  - Scroll
+  - {t: '$$mdi:mouse-right-click$$', h: right}
+  - 한/영
+  - Scroll
+  - $$mdi:keyboard-space$$
+  Scroll:
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - DEL
+  - $$mdi:keyboard-tab$$
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - KP MULTIPLY
+  - (
+  - )
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:apple-keyboard-control$$
+  - '='
+  - S
+  - '-'
+  - $$mdi:arrow-up-bold$$
+  - +
+  - Win+Shift+S
+  - $$mdi:arrow-up-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - '['
+  - ']'
+  - $$mdi:keyboard-return$$
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-option$$
+  - LGUI
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - '\'
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: Scroll, type: held}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: Scroll, type: held alternate}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+combos:
+- p: [45, 46]
+  k: .
+  l: [Base]
+- p: [4, 5]
+  k: BT CLR ALL
+  l: [Scroll]
+- p: [6, 7]
+  k: Studio Unlock
+  l: [Scroll]
+- p: [0, 1]
+  k: {h: '1', s: '$$mdi:bluetooth-connect$$'}
+  l: [Scroll]
+- p: [1, 2]
+  k: {h: '2', s: '$$mdi:bluetooth-connect$$'}
+  l: [Scroll]
+- p: [2, 3]
+  k: {h: '3', s: '$$mdi:bluetooth-connect$$'}
+  l: [Scroll]
+- p: [3, 4]
+  k: {h: '4', s: '$$mdi:bluetooth-connect$$'}
+  l: [Scroll]
+- p: [8, 9]
+  k: F11
+  l: [Scroll]
+- p: [9, 10]
+  k: F12
+  l: [Scroll]
+- p: [40, 41]
+  k: {t: '$$mdi:mouse-left-click$$', h: left}
+  l: [Base]
+- p: [28, 29]
+  k: {t: '$$mdi:mouse-right-click$$', h: right}
+  l: [Base]
+- p: [42, 43]
+  k: {t: '$$mdi:mouse-left-click$$', h: left}
+  l: [Base]
+- p: [30, 31]
+  k: {t: '$$mdi:mouse-right-click$$', h: right}
+  l: [Base]
